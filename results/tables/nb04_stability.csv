@@ -1,0 +1,8 @@
+,Jaccard across 10 data splits,Jaccard across 20 QAOA seeds (fixed split),fraction of 20 seeds returning the exact optimum
+QAOA,0.609,1.0,1.0
+QUBO-Exact,0.609,,
+QUBO-SA,0.609,,
+MI-top-k,0.763,,
+RFE,0.561,,
+Wrapper-Exhaustive,0.517,,
+Random,0.267,,

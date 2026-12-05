@@ -1,0 +1,8 @@
+method,mean_QUBO_energy,optimal_for_QUBO_rate,identical_to_exact_rate
+QAOA,-1.415,1.0,1.0
+QUBO-Exact,-1.415,1.0,1.0
+QUBO-SA,-1.415,1.0,1.0
+MI-top-k,-1.297,0.0,0.0
+RFE,-1.292,0.2,0.2
+Wrapper-Exhaustive,-1.326,0.5,0.5
+Random,-0.604,0.0,0.0

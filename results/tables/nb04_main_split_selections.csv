@@ -1,0 +1,8 @@
+method,features,n_features,QUBO energy,optimal for QUBO,runtime_s
+QAOA,"worst radius, mean concave points, area error, worst texture",4,-1.4839,True,0.5088
+QUBO-Exact,"worst radius, mean concave points, area error, worst texture",4,-1.4839,True,0.0002
+QUBO-SA,"worst radius, mean concave points, area error, worst texture",4,-1.4839,True,0.0405
+MI-top-k,"worst radius, mean concave points, area error, worst concavity",4,-1.4038,False,0.0187
+RFE,"worst radius, mean concave points, area error, worst texture",4,-1.4839,True,0.0145
+Wrapper-Exhaustive,"worst radius, mean concave points, area error, worst texture",4,-1.4839,True,2.9363
+Random,"worst radius, worst concavity, worst compactness, worst texture",4,-0.9321,False,0.0001

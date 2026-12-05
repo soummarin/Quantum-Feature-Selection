@@ -1,0 +1,71 @@
+seed,method,features,n_features,qubo_energy,runtime_s,optimal_for_qubo,same_as_exact
+0,QAOA,worst perimeter; worst concave points; area error; concavity error,4,-1.5049790363335376,0.49417549500000746,True,True
+0,QUBO-Exact,worst perimeter; worst concave points; area error; concavity error,4,-1.5049790363335376,0.00011189999997895939,True,True
+0,QUBO-SA,worst perimeter; worst concave points; area error; concavity error,4,-1.5049790363335376,0.0408697679999932,True,True
+0,MI-top-k,worst perimeter; worst concave points; mean concavity; area error,4,-1.3618586582731353,0.018889720999993642,False,False
+0,RFE,worst perimeter; worst concave points; mean concavity; area error,4,-1.3618586582731353,0.013246395000010125,False,False
+0,Wrapper-Exhaustive,worst perimeter; worst concave points; area error; concavity error,4,-1.5049790363335376,2.73968529199999,True,True
+0,Random,mean concavity; area error; worst concavity; mean compactness,4,-0.7624558876716492,8.572600000888997e-05,False,False
+1,QAOA,worst perimeter; worst concave points; area error; concavity error,4,-1.3677925943182245,0.49267094100008535,True,True
+1,QUBO-Exact,worst perimeter; worst concave points; area error; concavity error,4,-1.3677925943182245,0.00013839600001119834,True,True
+1,QUBO-SA,worst perimeter; worst concave points; area error; concavity error,4,-1.3677925943182245,0.04235429999999951,True,True
+1,MI-top-k,worst perimeter; worst concave points; mean concavity; area error,4,-1.1920445975198959,0.020641296999997394,False,False
+1,RFE,worst perimeter; worst concave points; area error; worst concavity,4,-1.2189088030803177,0.013499639000031038,False,False
+1,Wrapper-Exhaustive,worst perimeter; worst concave points; area error; concavity error,4,-1.3677925943182245,3.0049545890000218,True,True
+1,Random,mean concavity; area error; worst compactness; concavity error,4,-0.6955789892940842,8.159300000443181e-05,False,False
+2,QAOA,worst perimeter; worst concave points; area error; worst concavity,4,-1.3566407122908188,0.513014668999972,True,True
+2,QUBO-Exact,worst perimeter; worst concave points; area error; worst concavity,4,-1.3566407122908188,0.00011073499996427927,True,True
+2,QUBO-SA,worst perimeter; worst concave points; area error; worst concavity,4,-1.3566407122908188,0.041223035000029995,True,True
+2,MI-top-k,worst perimeter; worst concave points; mean concavity; area error,4,-1.2570192567987633,0.01919985600000018,False,False
+2,RFE,worst perimeter; worst concave points; mean concavity; area error,4,-1.2570192567987633,0.0132298870000227,False,False
+2,Wrapper-Exhaustive,worst perimeter; worst concave points; area error; worst concavity,4,-1.3566407122908188,2.745625034999989,True,True
+2,Random,worst perimeter; worst concave points; mean concavity; worst concavity,4,-0.993592099940976,8.228899997675398e-05,False,False
+3,QAOA,worst perimeter; worst concave points; area error; worst concavity,4,-1.3565301572974704,0.523354553000047,True,True
+3,QUBO-Exact,worst perimeter; worst concave points; area error; worst concavity,4,-1.3565301572974704,0.0001197469999851819,True,True
+3,QUBO-SA,worst perimeter; worst concave points; area error; worst concavity,4,-1.3565301572974704,0.04052862300000015,True,True
+3,MI-top-k,worst perimeter; worst concave points; mean concavity; area error,4,-1.2407162464053343,0.018698857000003954,False,False
+3,RFE,worst perimeter; worst concave points; area error; mean compactness,4,-1.084638547176617,0.013764172000037433,False,False
+3,Wrapper-Exhaustive,worst perimeter; worst concave points; area error; concave points error,4,-1.086975623608346,3.0150144039999986,False,False
+3,Random,worst perimeter; worst concave points; worst concavity; concave points error,4,-0.9810130516412556,9.892299999592069e-05,False,False
+4,QAOA,worst perimeter; area error; concavity error; worst smoothness,4,-1.3560626801419176,0.5283487789999981,True,True
+4,QUBO-Exact,worst perimeter; area error; concavity error; worst smoothness,4,-1.3560626801419176,0.00011050099999465601,True,True
+4,QUBO-SA,worst perimeter; area error; concavity error; worst smoothness,4,-1.3560626801419176,0.03991116800000327,True,True
+4,MI-top-k,worst perimeter; mean concave points; area error; worst concavity,4,-1.2946146809712076,0.019055569999977706,False,False
+4,RFE,worst perimeter; area error; worst concavity; worst smoothness,4,-1.2982981601001313,0.014364110000030905,False,False
+4,Wrapper-Exhaustive,worst perimeter; area error; worst concavity; worst smoothness,4,-1.2982981601001313,2.8307757020000395,False,False
+4,Random,worst concavity; mean compactness; worst compactness; concavity error,4,0.371050103923686,7.955899997114102e-05,False,False
+5,QAOA,worst perimeter; worst concave points; area error; concavity error,4,-1.4141744009229242,0.5299954609999418,True,True
+5,QUBO-Exact,worst perimeter; worst concave points; area error; concavity error,4,-1.4141744009229242,0.00013333999999076696,True,True
+5,QUBO-SA,worst perimeter; worst concave points; area error; concavity error,4,-1.4141744009229242,0.039961105000031694,True,True
+5,MI-top-k,worst perimeter; worst concave points; mean concavity; area error,4,-1.2503630241125023,0.017841351999948074,False,False
+5,RFE,worst perimeter; worst concave points; mean concavity; area error,4,-1.2503630241125023,0.013869562000024871,False,False
+5,Wrapper-Exhaustive,worst perimeter; worst concave points; area error; concavity error,4,-1.4141744009229242,2.7951728319999916,True,True
+5,Random,worst perimeter; area error; worst concavity; mean compactness,4,-1.0219018986331108,8.216699995955423e-05,False,False
+6,QAOA,worst perimeter; worst concave points; area error; concavity error,4,-1.5046193801960897,0.5552529469999854,True,True
+6,QUBO-Exact,worst perimeter; worst concave points; area error; concavity error,4,-1.5046193801960897,0.00011312500004123649,True,True
+6,QUBO-SA,worst perimeter; worst concave points; area error; concavity error,4,-1.5046193801960897,0.041583029000037186,True,True
+6,MI-top-k,worst perimeter; worst concave points; mean concavity; area error,4,-1.3547425954458348,0.01978015599996752,False,False
+6,RFE,worst perimeter; worst concave points; area error; worst concavity,4,-1.4074376364476038,0.012986519000037333,False,False
+6,Wrapper-Exhaustive,worst perimeter; worst concave points; area error; worst concavity,4,-1.4074376364476038,2.8426298589999988,False,False
+6,Random,mean concavity; area error; mean compactness; concavity error,4,-0.6398810771010943,8.716199999980745e-05,False,False
+7,QAOA,worst perimeter; mean concave points; area error; worst texture,4,-1.367794213947704,0.5357651359999522,True,True
+7,QUBO-Exact,worst perimeter; mean concave points; area error; worst texture,4,-1.367794213947704,0.00011144399996965149,True,True
+7,QUBO-SA,worst perimeter; mean concave points; area error; worst texture,4,-1.367794213947704,0.04209392799998568,True,True
+7,MI-top-k,worst perimeter; mean concave points; area error; worst concavity,4,-1.2996667980767498,0.019252958999970815,False,False
+7,RFE,worst perimeter; mean concave points; area error; worst texture,4,-1.367794213947704,0.013967725999975755,True,True
+7,Wrapper-Exhaustive,worst perimeter; mean concave points; worst texture; concave points error,4,-1.1459520564567143,2.7880027630000086,False,False
+7,Random,worst concavity; mean compactness; worst texture; concave points error,4,-0.26827761775336256,9.29859999700966e-05,False,False
+8,QAOA,worst perimeter; worst concave points; area error; worst texture,4,-1.5524495795036017,0.5545757550000872,True,True
+8,QUBO-Exact,worst perimeter; worst concave points; area error; worst texture,4,-1.5524495795036017,0.00011448899999777495,True,True
+8,QUBO-SA,worst perimeter; worst concave points; area error; worst texture,4,-1.5524495795036017,0.04404871100001628,True,True
+8,MI-top-k,worst perimeter; worst concave points; mean concavity; area error,4,-1.4007283909066786,0.019752171999982693,False,False
+8,RFE,worst perimeter; worst concave points; area error; worst texture,4,-1.5524495795036017,0.013904787000001306,True,True
+8,Wrapper-Exhaustive,worst perimeter; worst concave points; area error; worst texture,4,-1.5524495795036017,2.824067124999999,True,True
+8,Random,worst concave points; area error; mean compactness; worst texture,4,-1.1866750829525898,8.532600003263724e-05,False,False
+9,QAOA,worst perimeter; worst concave points; area error; worst concavity,4,-1.3643277289867797,0.5278550989999644,True,True
+9,QUBO-Exact,worst perimeter; worst concave points; area error; worst concavity,4,-1.3643277289867797,0.00010748899995860484,True,True
+9,QUBO-SA,worst perimeter; worst concave points; area error; worst concavity,4,-1.3643277289867797,0.04131639299998824,True,True
+9,MI-top-k,worst perimeter; worst concave points; mean concavity; area error,4,-1.3132960742987834,0.020044396000002962,False,False
+9,RFE,worst perimeter; worst concave points; area error; mean compactness,4,-1.1227948028413834,0.013400123999986135,False,False
+9,Wrapper-Exhaustive,worst perimeter; worst concave points; area error; mean compactness,4,-1.1227948028413834,2.8428200829999923,False,False
+9,Random,mean concavity; worst compactness; mean compactness; concave points error,4,0.14176903602188418,0.00012023499999713749,False,False
