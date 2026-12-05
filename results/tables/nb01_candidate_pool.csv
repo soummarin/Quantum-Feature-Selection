@@ -1,0 +1,9 @@
+,MI (nats),MI rank,RFE rank
+worst radius,0.4612,1,3
+mean concave points,0.446,4,6
+area error,0.35,10,8
+worst concavity,0.2994,11,9
+worst compactness,0.2196,14,27
+mean compactness,0.2188,15,20
+worst texture,0.1417,16,5
+concave points error,0.1254,17,18
