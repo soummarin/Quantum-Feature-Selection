@@ -1,0 +1,9 @@
+feature,relevance r_i
+worst radius,1.0
+mean concave points,0.9695
+area error,0.7575
+worst concavity,0.6525
+worst compactness,0.4806
+mean compactness,0.4792
+worst texture,0.3153
+concave points error,0.2629

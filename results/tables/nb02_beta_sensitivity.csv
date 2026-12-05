@@ -1,0 +1,6 @@
+beta,lam,cardinality,energy,features
+0.0,1.1,4,-3.3795,"worst radius, mean concave points, area error, worst concavity"
+0.25,1.293,4,-2.3916,"worst radius, mean concave points, area error, worst concavity"
+0.5,2.585,4,-1.4839,"worst radius, mean concave points, area error, worst texture"
+1.0,5.171,4,-0.1714,"worst radius, area error, worst texture, concave points error"
+2.0,10.342,4,1.764,"area error, worst compactness, worst texture, concave points error"

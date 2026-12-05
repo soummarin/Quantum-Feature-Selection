@@ -1,0 +1,11 @@
+rank,bitstring (q7..q0),cardinality,energy,features
+1,01000111,4,-1.4839,"worst radius, mean concave points, area error, worst texture"
+2,01001101,4,-1.4307,"worst radius, area error, worst concavity, worst texture"
+3,00001111,4,-1.4038,"worst radius, mean concave points, area error, worst concavity"
+4,01001110,4,-1.3727,"mean concave points, area error, worst concavity, worst texture"
+5,00010111,4,-1.3526,"worst radius, mean concave points, area error, worst compactness"
+6,01001011,4,-1.3511,"worst radius, mean concave points, worst concavity, worst texture"
+7,01010101,4,-1.3428,"worst radius, area error, worst compactness, worst texture"
+8,01010110,4,-1.2788,"mean concave points, area error, worst compactness, worst texture"
+9,11000011,4,-1.2623,"worst radius, mean concave points, worst texture, concave points error"
+10,01100101,4,-1.2597,"worst radius, area error, mean compactness, worst texture"
