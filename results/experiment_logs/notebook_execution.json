@@ -1,0 +1,37 @@
+{
+ "01_dataset_analysis.ipynb": {
+  "notebook": "01_dataset_analysis.ipynb",
+  "code_cells": 12,
+  "seconds": 15.3,
+  "executed_by": "scripts/nb_tools.py custom executor (no Jupyter kernel available)",
+  "timestamp": "2026-12-05 02:05:09"
+ },
+ "02_qubo_formulation.ipynb": {
+  "notebook": "02_qubo_formulation.ipynb",
+  "code_cells": 9,
+  "seconds": 1.8,
+  "executed_by": "scripts/nb_tools.py custom executor (no Jupyter kernel available)",
+  "timestamp": "2026-12-05 02:05:11"
+ },
+ "03_qaoa_implementation.ipynb": {
+  "notebook": "03_qaoa_implementation.ipynb",
+  "code_cells": 9,
+  "seconds": 6.4,
+  "executed_by": "scripts/nb_tools.py custom executor (no Jupyter kernel available)",
+  "timestamp": "2026-12-05 02:05:17"
+ },
+ "04_experimental_comparison.ipynb": {
+  "notebook": "04_experimental_comparison.ipynb",
+  "code_cells": 24,
+  "seconds": 182.4,
+  "executed_by": "scripts/nb_tools.py custom executor (no Jupyter kernel available)",
+  "timestamp": "2026-12-05 02:08:19"
+ },
+ "05_results_and_discussion.ipynb": {
+  "notebook": "05_results_and_discussion.ipynb",
+  "code_cells": 5,
+  "seconds": 2.5,
+  "executed_by": "scripts/nb_tools.py custom executor (no Jupyter kernel available)",
+  "timestamp": "2026-12-05 02:09:11"
+ }
+}

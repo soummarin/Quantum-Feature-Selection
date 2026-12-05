@@ -1,0 +1,44 @@
+test_baselines_return_k_features_in_pool (tests.test_evaluation.TestLeakageAndSelection.test_baselines_return_k_features_in_pool) ... ok
+test_exact_qubo_selection_has_cardinality_k (tests.test_evaluation.TestLeakageAndSelection.test_exact_qubo_selection_has_cardinality_k) ... ok
+test_fit_and_evaluate_returns_all_metrics (tests.test_evaluation.TestLeakageAndSelection.test_fit_and_evaluate_returns_all_metrics) ... ok
+test_full_selection_output_structure (tests.test_evaluation.TestLeakageAndSelection.test_full_selection_output_structure) ... ok
+test_pool_has_low_redundancy (tests.test_evaluation.TestLeakageAndSelection.test_pool_has_low_redundancy) ... ok
+test_pool_is_independent_of_test_labels (tests.test_evaluation.TestLeakageAndSelection.test_pool_is_independent_of_test_labels)
+Changing test labels / rows must not change the pool or QUBO (no leakage). ... ok
+test_relevance_range (tests.test_evaluation.TestLeakageAndSelection.test_relevance_range) ... ok
+test_scaler_fit_inside_pipeline (tests.test_evaluation.TestLeakageAndSelection.test_scaler_fit_inside_pipeline) ... ok
+test_stratified_split_preserves_class_ratio_and_disjoint (tests.test_evaluation.TestLeakageAndSelection.test_stratified_split_preserves_class_ratio_and_disjoint) ... ok
+test_jaccard_and_stability (tests.test_evaluation.TestMetrics.test_jaccard_and_stability) ... ok
+test_known_confusion_matrix (tests.test_evaluation.TestMetrics.test_known_confusion_matrix) ... ok
+test_perfect_classifier (tests.test_evaluation.TestMetrics.test_perfect_classifier) ... ok
+test_all_optimizers_run (tests.test_qaoa.TestCircuit.test_all_optimizers_run) ... ok
+test_gate_level_equals_diagonal_operator (tests.test_qaoa.TestCircuit.test_gate_level_equals_diagonal_operator) ... ok
+test_gate_list_structure (tests.test_qaoa.TestCircuit.test_gate_list_structure) ... ok
+test_known_p1_single_qubit_case (tests.test_qaoa.TestCircuit.test_known_p1_single_qubit_case) ... ok
+test_qaoa_beats_uniform_random_guessing (tests.test_qaoa.TestCircuit.test_qaoa_beats_uniform_random_guessing) ... ok
+test_qaoa_run_reports_consistent_quantities (tests.test_qaoa.TestCircuit.test_qaoa_run_reports_consistent_quantities) ... ok
+test_seed_reproducibility (tests.test_qaoa.TestCircuit.test_seed_reproducibility) ... ok
+test_shot_based_objective (tests.test_qaoa.TestCircuit.test_shot_based_objective) ... ok
+test_state_normalised (tests.test_qaoa.TestCircuit.test_state_normalised) ... ok
+test_zero_angles_give_uniform_distribution (tests.test_qaoa.TestCircuit.test_zero_angles_give_uniform_distribution) ... ok
+test_depolarize_matches_explicit_pauli_kraus (tests.test_qaoa.TestNoise.test_depolarize_matches_explicit_pauli_kraus) ... ok
+test_full_depolarization_makes_qubit_maximally_mixed (tests.test_qaoa.TestNoise.test_full_depolarization_makes_qubit_maximally_mixed) ... ok
+test_noise_preserves_normalisation_and_flattens (tests.test_qaoa.TestNoise.test_noise_preserves_normalisation_and_flattens) ... ok
+test_readout_error_preserves_probability (tests.test_qaoa.TestNoise.test_readout_error_preserves_probability) ... ok
+test_zero_noise_equals_ideal (tests.test_qaoa.TestNoise.test_zero_noise_equals_ideal) ... ok
+test_qiskit_crosscheck (tests.test_qaoa.TestQiskitCrossCheck.test_qiskit_crosscheck) ... skipped 'Qiskit not installed - cross-check skipped (NOT validated)'
+test_all_energies_vectorised_matches_energy (tests.test_qubo.TestQUBO.test_all_energies_vectorised_matches_energy) ... ok
+test_bitstring_roundtrip_and_endianness (tests.test_qubo.TestQUBO.test_bitstring_roundtrip_and_endianness) ... ok
+test_brute_force_is_global_minimum (tests.test_qubo.TestQUBO.test_brute_force_is_global_minimum) ... ok
+test_decoding_to_feature_names (tests.test_qubo.TestQUBO.test_decoding_to_feature_names) ... ok
+test_ising_equivalence_all_bitstrings (tests.test_qubo.TestQUBO.test_ising_equivalence_all_bitstrings) ... ok
+test_matrix_entries (tests.test_qubo.TestQUBO.test_matrix_entries) ... ok
+test_matrix_symmetric_and_valid (tests.test_qubo.TestQUBO.test_matrix_symmetric_and_valid) ... ok
+test_objective_matches_independent_evaluator_for_all_bitstrings (tests.test_qubo.TestQUBO.test_objective_matches_independent_evaluator_for_all_bitstrings) ... ok
+test_sufficient_lambda_enforces_cardinality (tests.test_qubo.TestQUBO.test_sufficient_lambda_enforces_cardinality) ... ok
+test_zero_penalty_does_not_enforce_cardinality (tests.test_qubo.TestQUBO.test_zero_penalty_does_not_enforce_cardinality) ... ok
+
+----------------------------------------------------------------------
+Ran 38 tests in 5.184s
+
+OK (skipped=1)
